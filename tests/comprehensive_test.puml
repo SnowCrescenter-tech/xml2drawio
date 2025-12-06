@@ -1,0 +1,57 @@
+@startuml
+' 综合测试文件 - 测试所有新增功能
+
+' 预处理器
+!define PROCESS :Processing;
+!define COLOR_THEME LightBlue
+
+' 全局样式配置
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam activityBackgroundColor COLOR_THEME
+skinparam handwritten false
+
+' 泳道
+|用户|
+start
+
+' 活动节点 - 中文自动宽度
+:这是一个包含很长中文描述的活动节点;
+
+' 超链接
+:访问 [[http://example.com 官方文档]] 获取帮助;
+
+' Creole 格式
+:**粗体文本** 和 //斜体文本//;
+
+' 使用 !define 定义的宏
+PROCESS
+
+' 列表语法测试
+note right
+* 项目 1
+* 项目 2
+# 步骤 1
+# 步骤 2
+end note
+
+|系统|
+' 条件分支
+if (条件成立?) then (是)
+  :执行操作 A;
+  -[#green,bold]-> 
+else (否)
+  :执行操作 B;
+endif
+
+' Fork/Split 并行
+fork
+  :并行任务 1;
+fork again
+  :并行任务 2;
+end fork
+
+|用户|
+stop
+
+@enduml

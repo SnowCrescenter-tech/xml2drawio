@@ -1,0 +1,31 @@
+@startuml
+' 这是一个综合测试文件
+/' 块注释
+   测试多种功能
+'/
+
+skinparam backgroundColor AliceBlue
+skinparam handwritten true
+
+start
+
+:初始化系统 ' 这是行尾注释;
+
+if (检查权限?) then (yes)
+  :执行操作;
+  :完成任务;
+else (no)
+  :拒绝访问;
+  kill
+endif
+
+:查看结果 [[http://example.com 点击查看]];
+
+fork
+  :任务A;
+fork again
+  :任务B;
+end fork
+
+stop
+@enduml

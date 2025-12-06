@@ -1,0 +1,82 @@
+<mxfile host="Electron" modified="2025-11-28T13:14:58" agent="PythonConverter" version="21.0.0" type="device">
+<diagram id="diagram_1" name="Page-1">
+<mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+<root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="3" value="Start" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;fillColor=#F0F8FF;comic=1;" vertex="1" parent="1">
+<mxGeometry x="200" y="40" width="40" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="4" value="检查权限?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fillColor=#F0F8FF;comic=1;" vertex="1" parent="1">
+<mxGeometry x="200" y="120" width="80" height="80" as="geometry"/>
+</mxCell>
+<mxCell id="6" value="执行操作" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#F0F8FF;comic=1;" vertex="1" parent="1">
+<mxGeometry x="200" y="240" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="8" value="完成任务" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#F0F8FF;comic=1;" vertex="1" parent="1">
+<mxGeometry x="200" y="340" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="10" value="拒绝访问" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#F0F8FF;comic=1;" vertex="1" parent="1">
+<mxGeometry x="400" y="120" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="12" value="X" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;fillColor=#f8cecc;strokeColor=#b85450;fontSize=16;fontStyle=1;fillColor=#F0F8FF;comic=1;" vertex="1" parent="1">
+<mxGeometry x="400" y="220" width="40" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="14" value="查看结果 <a href="http://example.com">点击查看</a>" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#F0F8FF;comic=1;" vertex="1" parent="1">
+<mxGeometry x="200" y="440" width="300" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="16" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fillColor=#F0F8FF;comic=1;" vertex="1" parent="1">
+<mxGeometry x="200" y="540" width="100" height="6" as="geometry"/>
+</mxCell>
+<mxCell id="18" value="任务A" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#F0F8FF;comic=1;" vertex="1" parent="1">
+<mxGeometry x="200" y="586" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="20" value="任务B" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#F0F8FF;comic=1;" vertex="1" parent="1">
+<mxGeometry x="350" y="586" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="22" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fillColor=#F0F8FF;comic=1;" vertex="1" parent="1">
+<mxGeometry x="200" y="726" width="100" height="6" as="geometry"/>
+</mxCell>
+<mxCell id="25" value="End" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=4;fillColor=#f8cecc;strokeColor=#b85450;fillColor=#F0F8FF;comic=1;" vertex="1" parent="1">
+<mxGeometry x="200" y="772" width="40" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="3" target="4">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="7" value="yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;exitX=0.5;exitY=1;" edge="1" parent="1" source="4" target="6">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="6" target="8">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="11" value="no" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;exitX=1;exitY=0.5;" edge="1" parent="1" source="4" target="10">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="10" target="12">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="8" target="14">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="14" target="16">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="16" target="18">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="16" target="20">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="18" target="22">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="24" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="20" target="22">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="22" target="25">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+</root>
+</mxGraphModel>
+</diagram>
+</mxfile>

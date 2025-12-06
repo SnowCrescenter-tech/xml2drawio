@@ -1,0 +1,13 @@
+@startuml
+start
+:检查数据 <格式>;
+note right: 这是一个注释 <测试>
+if (x < 10 && y > 5) then (是)
+  :处理 "特殊" 字符;
+else (否)
+  :跳过 & 继续;
+endif
+:完成任务
+包含'引号'和"双引号";
+stop
+@enduml

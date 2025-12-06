@@ -1,0 +1,31 @@
+<mxfile host="Electron" modified="2025-11-28T13:15:26" agent="PythonConverter" version="21.0.0" type="device">
+<diagram id="diagram_1" name="Page-1">
+<mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+<root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="3" value="User<hr size='1'/><div style='text-align:left;padding-left:4px;'>+ name : String<br>- password : String<br># id : int<br>~ email : String<br>+ <u>getInstance()</u><br>+ <i>validate()</i></div>" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#ADD8E6;" vertex="1" parent="1">
+<mxGeometry x="40" y="40" width="160" height="80" as="geometry"/>
+</mxCell>
+<mxCell id="4" value="&lt;&lt;Entity&gt;&gt;<br><b>Order</b><hr size='1'/><div style='text-align:left;padding-left:4px;'>+ orderId : String<br>+ items : List<Item></div>" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#ADD8E6;" vertex="1" parent="1">
+<mxGeometry x="260" y="40" width="160" height="80" as="geometry"/>
+</mxCell>
+<mxCell id="5" value="IPayment<hr size='1'/><div style='text-align:left;padding-left:4px;'>+ process()</div>" style="shape=rect;html=1;verticalAlign=top;fontStyle=1;whiteSpace=wrap;align=center;" vertex="1" parent="1">
+<mxGeometry x="480" y="40" width="160" height="80" as="geometry"/>
+</mxCell>
+<mxCell id="8" value="This is a note" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+<mxGeometry x="220" y="40" width="100" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="6" value="1 ── places ▶ ── many" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=diamondThin;startFill=1;" edge="1" parent="1" source="3" target="4">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="7" value="implements" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=block;endFill=0;" edge="1" parent="1" source="4" target="5">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=none;" edge="1" parent="1" source="8" target="3">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+</root>
+</mxGraphModel>
+</diagram>
+</mxfile>

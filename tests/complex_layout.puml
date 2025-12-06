@@ -1,0 +1,30 @@
+@startuml
+start
+
+:步骤1: 初始化;
+
+if (条件A?) then (是)
+    :步骤2A: 处理A;
+    if (条件B?) then (是)
+        :步骤3A: 子处理;
+    else (否)
+        :步骤3B: 其他;
+    endif
+else (否)
+    :步骤2B: 处理B;
+endif
+
+:步骤4: 合并;
+
+fork
+    :并行任务1;
+fork again
+    :并行任务2;
+fork again
+    :并行任务3;
+end fork
+
+:步骤5: 完成;
+
+stop
+@enduml

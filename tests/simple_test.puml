@@ -1,0 +1,15 @@
+@startuml
+' 简单测试 - 验证XML转义和基本布局
+
+start
+:步骤 1;
+:步骤 2;
+if (条件?) then (是)
+  :执行 A;
+else (否)
+  :执行 B;
+endif
+:步骤 3;
+stop
+
+@enduml

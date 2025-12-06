@@ -1,0 +1,106 @@
+<mxfile host="Electron" modified="2025-11-28T13:32:48" agent="PythonConverter" version="21.0.0" type="device">
+<diagram id="diagram_1" name="Page-1">
+<mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+<root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="3" value="用户" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+<mxGeometry x="40" y="40" width="390" height="1112" as="geometry"/>
+</mxCell>
+<mxCell id="4" value="Start" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=Arial;fontSize=12;" vertex="1" parent="3">
+<mxGeometry x="50" y="0" width="40" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="5" value="这是一个包含很长中文描述的活动节点" style="rounded=1;fillColor=#ADD8E6;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fontFamily=Arial;fontSize=12;" vertex="1" parent="3">
+<mxGeometry x="50" y="80" width="300" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="7" value="访问 <a href="http://example.com">官方文档</a> 获取帮助" style="rounded=1;fillColor=#ADD8E6;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fontFamily=Arial;fontSize=12;" vertex="1" parent="3">
+<mxGeometry x="50" y="180" width="300" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="9" value="<b>粗体文本</b> 和 <i>斜体文本</i>" style="rounded=1;fillColor=#ADD8E6;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fontFamily=Arial;fontSize=12;" vertex="1" parent="3">
+<mxGeometry x="50" y="280" width="264" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="11" value="Processing" style="rounded=1;fillColor=#ADD8E6;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fontFamily=Arial;fontSize=12;" vertex="1" parent="3">
+<mxGeometry x="50" y="380" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="13" value="• 项目 1
+• 项目 2
+1. 步骤 1
+2. 步骤 2" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#ffe6cc;strokeColor=#d79b00;fontFamily=Arial;fontSize=12;" vertex="1" parent="3">
+<mxGeometry x="190" y="380" width="100" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="15" value="系统" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+<mxGeometry x="340" y="40" width="300" height="1032" as="geometry"/>
+</mxCell>
+<mxCell id="16" value="条件成立?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontFamily=Arial;fontSize=12;" vertex="1" parent="15">
+<mxGeometry x="10" y="580" width="80" height="80" as="geometry"/>
+</mxCell>
+<mxCell id="18" value="执行操作 A" style="rounded=1;fillColor=#ADD8E6;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fontFamily=Arial;fontSize=12;" vertex="1" parent="15">
+<mxGeometry x="10" y="700" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="20" value="执行操作 B" style="rounded=1;fillColor=#ADD8E6;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fontFamily=Arial;fontSize=12;" vertex="1" parent="15">
+<mxGeometry x="10" y="540" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="22" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontFamily=Arial;fontSize=12;" vertex="1" parent="15">
+<mxGeometry x="10" y="800" width="100" height="6" as="geometry"/>
+</mxCell>
+<mxCell id="25" value="并行任务 1" style="rounded=1;fillColor=#ADD8E6;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fontFamily=Arial;fontSize=12;" vertex="1" parent="15">
+<mxGeometry x="10" y="846" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="27" value="并行任务 2" style="rounded=1;fillColor=#ADD8E6;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fontFamily=Arial;fontSize=12;" vertex="1" parent="15">
+<mxGeometry x="10" y="846" width="120" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="29" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontFamily=Arial;fontSize=12;" vertex="1" parent="15">
+<mxGeometry x="10" y="986" width="100" height="6" as="geometry"/>
+</mxCell>
+<mxCell id="32" value="End" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=4;fillColor=#f8cecc;strokeColor=#b85450;fontFamily=Arial;fontSize=12;" vertex="1" parent="3">
+<mxGeometry x="50" y="1032" width="40" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="4" target="5">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="5" target="7">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="7" target="9">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="9" target="11">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=none;" edge="1" parent="1" source="13" target="11">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="11" target="16">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="19" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;exitX=0.5;exitY=1;" edge="1" parent="1" source="16" target="18">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="21" value="否" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;exitX=1;exitY=0.5;" edge="1" parent="1" source="16" target="20">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="18" target="22">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="24" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="20" target="22">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="22" target="25">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="22" target="27">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="30" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="25" target="29">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="27" target="29">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="29" target="32">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+</root>
+</mxGraphModel>
+</diagram>
+</mxfile>

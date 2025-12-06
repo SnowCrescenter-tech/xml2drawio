@@ -1,0 +1,27 @@
+@startuml
+skinparam classBackgroundColor LightBlue
+
+class User {
+  +name : String
+  -password : String
+  #id : int
+  ~email : String
+  +{static} getInstance()
+  +{abstract} validate()
+}
+
+class Order <<Entity>> {
+  +orderId : String
+  +items : List<Item>
+}
+
+interface IPayment {
+  +process()
+}
+
+User "1" *-- "many" Order : places >
+Order ..|> IPayment : implements
+
+note right of User : This is a note
+
+@enduml
